@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi👋, I'm Manvitha, a passionate tech enthusiast, problem solver, and leader who loves building impactful solutions.<br>My expertise spans full-stack development, AI/ML, data analytics, and mobile app development. <br>I actively contribute to social initiatives and lead tech communities to drive change through technology.
+Hi👋, I'm Manvitha, a passionate tech enthusiast, problem solver, and leader who loves building impactful solutions.<br>My expertise spans full-stack development, AI/ML, data analytics, and mobile app development. 
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manvitha-pentapati-341a9327a/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:manvip2804@gmail.com) 
