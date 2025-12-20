@@ -55,38 +55,26 @@ Real-time Indian Sign Language translator supporting **16+ regional languages**.
 
 ## 🛠️ Technical Arsenal
 
-<table>
-<tr>
-<td valign="top" width="33%">
+Programming Languages
+Python • JavaScript • TypeScript • Java • C++ • SQL • Dart
 
-### 💻 Programming Languages
-`Python` `JavaScript` `TypeScript` `Java` `C++` `SQL` `Dart`
+Web & App Development
+React.js • Next.js • Node.js • Express.js • FastAPI • Flask • Flutter
 
-### 🌐 Web & App Development
-`React.js` `Next.js` `Node.js` `Express.js` `FastAPI` `Flask` `Flutter`
+AI & Machine Learning
+TensorFlow • PyTorch • Scikit-learn • Keras • NLP • Computer Vision
+OpenCV • Hugging Face • LangChain • LangGraph
 
-</td>
-<td valign="top" width="33%">
+Cloud, DevOps & Version Control
+AWS • Google Cloud Platform • Azure • Docker • Kubernetes
+Git • GitHub • GitHub Actions • CI/CD
 
-### 🤖 AI & Machine Learning
-`TensorFlow` `PyTorch` `Scikit-learn` `Keras` `NLP` `Computer Vision` `OpenCV` `Hugging Face` `LangChain` `LangGraph`
+Databases & Analytics
+PostgreSQL • MongoDB • MySQL • Redis • Supabase • Firebase
+Pandas • NumPy • Excel • Tableau • Power BI
 
-### 🔧 MLOps & Experimentation
-`DVC` `DagsHub` `Data & Model Versioning` `Experiment Tracking` `Model Deployment`
-
-</td>
-<td valign="top" width="33%">
-
-### ☁️ Cloud, DevOps & Version Control
-`AWS` `Google Cloud Platform` `Azure` `Docker` `Kubernetes` `Git` `GitHub` `GitHub Actions` `CI/CD`
-
-### 🗄️ Databases & Analytics
-`PostgreSQL` `MongoDB` `MySQL` `Redis` `Supabase` `Firebase` `Pandas` `NumPy` `Excel` `Tableau` `Power BI`
-
-</td>
-</tr>
-</table>
-
+MLOps & Experimentation
+DVC • DagsHub • Data & Model Versioning • Experiment Tracking • Model Deployment
 ---
 
 ## 🎯 What I'm Up To
