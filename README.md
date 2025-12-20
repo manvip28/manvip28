@@ -55,28 +55,37 @@ Real-time Indian Sign Language translator supporting **16+ regional languages**.
 
 ## 🛠️ Technical Arsenal
 
-```text
-Programming Languages
-Python • JavaScript • TypeScript • Java • C++ • SQL • Dart
+<table>
+<tr>
+<td valign="top" width="33%">
 
-Web & App Development
-React.js • Next.js • Node.js • Express.js • FastAPI • Flask • Flutter
+### 💻 Programming Languages
+`Python` `JavaScript` `TypeScript` `Java` `C++` `SQL` `Dart`
 
-AI & Machine Learning
-TensorFlow • PyTorch • Scikit-learn • Keras • NLP • Computer Vision
-OpenCV • Hugging Face • LangChain • LangGraph
+### 🌐 Web & App Development
+`React.js` `Next.js` `Node.js` `Express.js` `FastAPI` `Flask` `Flutter`
 
-Cloud, DevOps & Version Control
-AWS • Google Cloud Platform • Azure • Docker • Kubernetes
-Git • GitHub • GitHub Actions • CI/CD
+</td>
+<td valign="top" width="33%">
 
-Databases & Analytics
-PostgreSQL • MongoDB • MySQL • Redis • Supabase • Firebase
-Pandas • NumPy • Excel • Tableau • Power BI
+### 🤖 AI & Machine Learning
+`TensorFlow` `PyTorch` `Scikit-learn` `Keras` `NLP` `Computer Vision` `OpenCV` `Hugging Face` `LangChain` `LangGraph`
 
-MLOps & Experimentation
-DVC • DagsHub • Data & Model Versioning • Experiment Tracking • Model Deployment
-```
+### 🔧 MLOps & Experimentation
+`DVC` `DagsHub` `Data & Model Versioning` `Experiment Tracking` `Model Deployment`
+
+</td>
+<td valign="top" width="33%">
+
+### ☁️ Cloud, DevOps & Version Control
+`AWS` `Google Cloud Platform` `Azure` `Docker` `Kubernetes` `Git` `GitHub` `GitHub Actions` `CI/CD`
+
+### 🗄️ Databases & Analytics
+`PostgreSQL` `MongoDB` `MySQL` `Redis` `Supabase` `Firebase` `Pandas` `NumPy` `Excel` `Tableau` `Power BI`
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -104,14 +113,3 @@ DVC • DagsHub • Data & Model Versioning • Experiment Tracking • Model De
 ## 🤝 Let's Connect
 
 Always open to collaborating on interesting projects or just chatting about tech!
-
-
-<br>
-
-![Profile Views](https://visitcount.itsvg.in/api?id=manvip28&icon=5&color=6)
-
----
-
-<sub>⭐️ From [manvip28](https://github.com/manvip28)</sub>
-
-</div>
