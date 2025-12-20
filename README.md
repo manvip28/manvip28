@@ -1,6 +1,6 @@
 <div align="center">
   
-# 👋 Hi, I'm Manvi
+# 👋 Hi, I'm Manvitha Pentapati
 
 ### AI/ML Engineer | Full-Stack Developer | Problem Solver
 
@@ -55,6 +55,7 @@ Real-time Indian Sign Language translator supporting **16+ regional languages**.
 
 ## 🛠️ Technical Arsenal
 
+```text
 Programming Languages
 Python • JavaScript • TypeScript • Java • C++ • SQL • Dart
 
@@ -75,6 +76,8 @@ Pandas • NumPy • Excel • Tableau • Power BI
 
 MLOps & Experimentation
 DVC • DagsHub • Data & Model Versioning • Experiment Tracking • Model Deployment
+```
+
 ---
 
 ## 🎯 What I'm Up To
