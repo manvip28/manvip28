@@ -1,6 +1,6 @@
 <div align="center">
   
-# 👋 Hi, I'm Manvitha Pentapati
+# 👋 Hi, I'm Manvi
 
 ### AI/ML Engineer | Full-Stack Developer | Problem Solver
 
