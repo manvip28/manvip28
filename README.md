@@ -93,7 +93,7 @@ DVC • DagsHub • Data & Model Versioning • Experiment Tracking • Model De
 
 <div align="center">
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=manvip28&theme=tokyonight)](https://git.io/streak-stats)
+<a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats.herokuapp.com?user=manvip28&theme=tokyonight" alt="GitHub Streak" /></a>
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=manvip28&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact&border_radius=10" alt="Top Languages" height="180"/>
 
